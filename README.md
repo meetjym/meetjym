@@ -6,7 +6,7 @@
 <p align="center">
   <img width="100%" src="./profile/bing.jpg" alt="Bing daily wallpaper" />
 </p>
-<p align="center"><sub>🖼️ 必应每日一图 Bing Daily · 2026-12-04 · 让野外的斑点身影长存<br/>雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)</sub></p>
+<p align="center"><sub>🖼️ 必应每日一图 Bing Daily · 2026-12-05 · 水岸边的生命<br/>鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)</sub></p>
 <!-- BING:END -->
 
 
@@ -61,7 +61,7 @@
 </p>
 
 <!-- UPDATED:START -->
-<p align="center"><sub>🕒 更新于 Updated: 2026-12-04 19:44 (UTC+8)</sub></p>
+<p align="center"><sub>🕒 更新于 Updated: 2026-12-05 12:50 (UTC+8)</sub></p>
 <!-- UPDATED:END -->
 
 <p align="center"><sub>慢慢来，比较快。 Slow is smooth, smooth is fast.</sub></p>
