@@ -6,7 +6,7 @@
 <p align="center">
   <img width="100%" src="./profile/bing.jpg" alt="Bing daily wallpaper" />
 </p>
-<p align="center"><sub>🖼️ 必应每日一图 Bing Daily · 2026-12-23 · 披上璀璨灯饰<br/>穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)</sub></p>
+<p align="center"><sub>🖼️ 必应每日一图 Bing Daily · 2026-12-24 · 圣诞节前夜<br/>圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)</sub></p>
 <!-- BING:END -->
 
 
@@ -61,7 +61,7 @@
 </p>
 
 <!-- UPDATED:START -->
-<p align="center"><sub>🕒 更新于 Updated: 2026-12-23 11:44 (UTC+8)</sub></p>
+<p align="center"><sub>🕒 更新于 Updated: 2026-12-24 11:48 (UTC+8)</sub></p>
 <!-- UPDATED:END -->
 
 <p align="center"><sub>慢慢来，比较快。 Slow is smooth, smooth is fast.</sub></p>
