@@ -6,7 +6,7 @@
 <p align="center">
   <img width="100%" src="./profile/bing.jpg" alt="Bing daily wallpaper" />
 </p>
-<p align="center"><sub>🖼️ 必应每日一图 Bing Daily · 2026-12-29 · 初尝巧克力山<br/>巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)</sub></p>
+<p align="center"><sub>🖼️ 必应每日一图 Bing Daily · 2026-12-30 · 云端堡垒<br/>卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)</sub></p>
 <!-- BING:END -->
 
 
@@ -61,7 +61,7 @@
 </p>
 
 <!-- UPDATED:START -->
-<p align="center"><sub>🕒 更新于 Updated: 2026-12-29 13:02 (UTC+8)</sub></p>
+<p align="center"><sub>🕒 更新于 Updated: 2026-12-30 11:51 (UTC+8)</sub></p>
 <!-- UPDATED:END -->
 
 <p align="center"><sub>慢慢来，比较快。 Slow is smooth, smooth is fast.</sub></p>
